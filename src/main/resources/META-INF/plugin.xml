@@ -1,0 +1,14 @@
+<idea-plugin>
+    <id>dev.vatnar.vatnar-theme</id>
+    <name>Vatnar Theme</name>
+    <vendor>Peter Vatnar Andersson</vendor>
+    <description><![CDATA[
+        Vatnar UI and color scheme.
+        ]]></description>
+    <depends>com.intellij.modules.lang</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="a7e33c94-5f2d-4e8a-b9c1-3d6f8a2e7b41" path="/Vatnar.theme.json"/>
+        <bundledColorScheme id="Vatnar-theme" path="/Vatnar"/>
+    </extensions>
+</idea-plugin>
