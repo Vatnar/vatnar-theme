@@ -3,5 +3,4 @@ build/
 .idea/
 *.iml
 out/
-.gradle
-gradle.zip
+local.properties

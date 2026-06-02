@@ -1,8 +1,8 @@
 {
-  "name": "Vatnar Theme",
+  "name": "Vatnar Boring",
   "dark": true,
   "author": "Peter Vatnar Andersson",
-  "editorScheme": "/Vatnar.xml",
+  "editorScheme": "/Vatnar-boring.xml",
   "colors": {
     "bg": "#0a0a0a",
     "bgDark": "#020202",
@@ -84,11 +84,31 @@
       "ArrowButton": {
         "iconColor": "fgMuted",
         "disabledIconColor": "#555555",
-        "nonEditableBackground": "bgLight"
+        "nonEditableBackground": "bgLight",
+        "background": "bgLight"
       }
     },
-    "ComboPopup": {
-      "background": "bgLight",
+"ComboPopup": {
+      "background": "bgDark",
+      "foreground": "fg",
+      "selectionBackground": "selection",
+      "selectionForeground": "fgBright"
+    },
+    "ContentComboBackground": {
+      "background": "bg"
+    },
+    "Counter": {
+      "background": "accent",
+      "foreground": "bgDark"
+    },
+    "DropDown": {
+      "background": "bgDark",
+      "foreground": "fg",
+      "selectionBackground": "selection",
+      "selectionForeground": "fgBright"
+    },
+    "DropDownPopup": {
+      "background": "bgDark",
       "foreground": "fg"
     },
     "ContentComboBackground": {
@@ -173,11 +193,20 @@
       "allocatedBackground": "bgLight"
     },
     "Menu": {
-      "background": "bgLight",
+      "background": "bgDark",
       "foreground": "fg",
       "selectionBackground": "selection",
       "selectionForeground": "fgBright",
       "separatorColor": "border"
+    },
+    "MenuItem": {
+      "background": "bgDark",
+      "foreground": "fg",
+      "selectionBackground": "selection",
+      "selectionForeground": "fgBright",
+      "disabledForeground": "fgMuted",
+      "acceleratorForeground": "fgMuted",
+      "acceleratorSelectionForeground": "fgBright"
     },
     "MenuBar": {
       "background": "bgDark",

@@ -1,4 +1,4 @@
-<scheme name="Vatnar-theme" version="1" parent_scheme="Darcula">
+<scheme name="Vatnar-boring" version="1" parent_scheme="Darcula">
   <colors>
     <option name="GUTTER_BACKGROUND" value="020202" />
     <option name="SELECTION_BACKGROUND" value="494949" />

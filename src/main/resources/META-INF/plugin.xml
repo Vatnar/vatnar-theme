@@ -2,13 +2,13 @@
     <id>dev.vatnar.vatnar-theme</id>
     <name>Vatnar Theme</name>
     <vendor>Peter Vatnar Andersson</vendor>
-    <description><![CDATA[
-        Vatnar UI and color scheme.
-        ]]></description>
+    <description><![CDATA[A very beautiful theme that i created based on ryan fleurys colours with a few changes. And now i gotta keep typing due to some description minimal length thingy]]></description>
     <depends>com.intellij.modules.lang</depends>
 
     <extensions defaultExtensionNs="com.intellij">
-        <themeProvider id="a7e33c94-5f2d-4e8a-b9c1-3d6f8a2e7b41" path="/Vatnar.theme.json"/>
-        <bundledColorScheme id="Vatnar-theme" path="/Vatnar"/>
+        <themeProvider id="a7e33c94-5f2d-4e8a-b9c1-3d6f8a2e7b41" path="/Vatnar-boring.theme.json"/>
+        <bundledColorScheme id="Vatnar-boring" path="/Vatnar-boring"/>
+        <themeProvider id="b3f29c81-6e4a-4d12-b5a7-2c8e9f4d1a53" path="/Vatnar-joy.theme.json"/>
+        <bundledColorScheme id="Vatnar-joy" path="/Vatnar-joy"/>
     </extensions>
 </idea-plugin>
